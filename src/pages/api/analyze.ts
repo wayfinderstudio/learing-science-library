@@ -1,5 +1,5 @@
 import type { APIRoute } from 'astro';
-import Anthropic from '@anthropic-ai/sdk';
+import type Anthropic from '@anthropic-ai/sdk';
 import { auditData } from '../../data/auditPrompts';
 import {
   upfrontQuestions,
@@ -9,6 +9,7 @@ import {
   type SectionType,
 } from '../../data/upfrontQuestions';
 import { MAX_IMAGES_PER_SECTION } from '../../config/constants';
+import { aiErrorResponse, askForJson, requireReply } from '../../lib/claude';
 
 export const prerender = false;
 
@@ -163,15 +164,6 @@ Analyze the screenshots now and provide your assessment.`;
 
 export const POST: APIRoute = async ({ request }) => {
   try {
-    const apiKey = import.meta.env.ANTHROPIC_API_KEY;
-
-    if (!apiKey) {
-      return new Response(
-        JSON.stringify({ error: 'API key not configured' }),
-        { status: 500, headers: { 'Content-Type': 'application/json' } }
-      );
-    }
-
     const { images, sectionName, sectionType, sectionNotes, upfrontContext } = await request.json();
 
     if (!images || !Array.isArray(images) || images.length === 0) {
@@ -188,8 +180,6 @@ export const POST: APIRoute = async ({ request }) => {
       );
     }
 
-    const client = new Anthropic({ apiKey });
-
     // Use override if provided, otherwise detect from name
     const resolvedSectionType: SectionType = sectionType || (sectionName ? detectSectionType(sectionName) : 'overall');
 
@@ -202,35 +192,14 @@ export const POST: APIRoute = async ({ request }) => {
       },
     }));
 
-    const response = await client.messages.create({
-      model: 'claude-sonnet-4-20250514',
-      max_tokens: 4096,
-      messages: [
-        {
-          role: 'user',
-          content: [
-            ...imageContent,
-            {
-              type: 'text',
-              text: buildPrompt(sectionName, resolvedSectionType, sectionNotes, upfrontContext),
-            },
-          ],
-        },
-      ],
-    });
-
-    const textContent = response.content.find((block) => block.type === 'text');
-    if (!textContent || textContent.type !== 'text') {
-      throw new Error('No text response from API');
-    }
-
-    // Parse the JSON response
-    const jsonMatch = textContent.text.match(/\{[\s\S]*\}/);
-    if (!jsonMatch) {
-      throw new Error('Could not parse JSON from response');
-    }
-
-    const result: AnalysisResult = JSON.parse(jsonMatch[0]);
+    const result: AnalysisResult = await askForJson(import.meta.env.ANTHROPIC_API_KEY, [
+      ...imageContent,
+      {
+        type: 'text',
+        text: buildPrompt(sectionName, resolvedSectionType, sectionNotes, upfrontContext),
+      },
+    ]);
+    requireReply(!!result.scores && typeof result.scores === 'object');
 
     // Add non-applicable principles to the response
     // so the UI can display them properly
@@ -258,10 +227,6 @@ export const POST: APIRoute = async ({ request }) => {
       headers: { 'Content-Type': 'application/json' },
     });
   } catch (error) {
-    console.error('Analysis error:', error);
-    return new Response(
-      JSON.stringify({ error: error instanceof Error ? error.message : 'Analysis failed' }),
-      { status: 500, headers: { 'Content-Type': 'application/json' } }
-    );
+    return aiErrorResponse('Analysis error:', error);
   }
 };
