@@ -150,6 +150,17 @@ export const followUpQuestions: Record<string, FollowUpQuestionData> = {
     freeTextPrompt: 'Describe how learners apply knowledge to new contexts:',
     appliesTo: ['lesson', 'practice', 'overall'],
   },
+  'feedback-timing': {
+    options: [
+      'Feedback points to the specific part of the work that needs to change',
+      'Feedback says what to do next, in words learners already know',
+      'Feedback comments on the work, not on the learner',
+      'Feedback arrives while learners can still use it',
+      'Learners can revise their work or try a similar problem after feedback',
+    ],
+    freeTextPrompt: 'Describe the feedback learners receive and what they can do with it:',
+    appliesTo: ['quiz', 'post-quiz', 'practice', 'review'],
+  },
 };
 
 /**

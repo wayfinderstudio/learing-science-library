@@ -167,34 +167,34 @@ export const upfrontQuestions: UpfrontQuestion[] = [
   // === QUIZ / ASSESSMENT QUESTIONS ===
   {
     id: 'quiz-feedback',
-    principleIds: ['retrieval-practice', 'elaboration'],
+    principleIds: ['retrieval-practice', 'elaboration', 'feedback-timing'],
     question: 'What kind of feedback do learners receive on quiz questions?',
     appliesTo: ['quiz', 'pre-quiz', 'post-quiz'],
     options: [
       {
         value: 'none',
         label: 'No feedback - just a final score',
-        scoringHint: 'No feedback on individual questions - retrieval practice score 2, elaboration score 1',
+        scoringHint: 'No feedback on individual questions - retrieval practice score 2, elaboration score 1, feedback-timing score 1',
       },
       {
         value: 'correct-incorrect',
         label: 'Shows whether each answer was correct or incorrect',
-        scoringHint: 'Basic correctness feedback - retrieval practice score 3, elaboration score 2',
+        scoringHint: 'Basic correctness feedback - retrieval practice score 3, elaboration score 2, feedback-timing score 2',
       },
       {
         value: 'correct-answer',
         label: 'Shows the correct answer after incorrect responses',
-        scoringHint: 'Answer revelation feedback - retrieval practice score 3-4, elaboration score 2-3',
+        scoringHint: 'Answer revelation feedback - retrieval practice score 3-4, elaboration score 2-3, feedback-timing score 2-3',
       },
       {
         value: 'explanation',
         label: 'Explains WHY the answer is correct or incorrect',
-        scoringHint: 'Explanatory feedback - retrieval practice score 4, elaboration score 4',
+        scoringHint: 'Explanatory feedback - retrieval practice score 4, elaboration score 4, feedback-timing score 3-4 (4 only if learners can try again)',
       },
       {
         value: 'adaptive-explanation',
         label: 'Provides personalized explanations based on the specific mistake',
-        scoringHint: 'Adaptive explanatory feedback - retrieval practice score 5, elaboration score 5',
+        scoringHint: 'Adaptive explanatory feedback - retrieval practice score 5, elaboration score 5, feedback-timing score 4-5 (5 only if learners can try again)',
       },
     ],
     freeTextPrompt: 'Describe the feedback learners receive:',

@@ -14,6 +14,7 @@ import {
 import { getRelevantFollowUpPrinciples } from '../../data/followUpQuestions';
 import type { NavigationSession, CapturedMoment, LearningContentType } from '../../types/navigation';
 import { MAX_IMAGES_PER_SECTION } from '../../config/constants';
+import { parseLegacyRatings } from '../../lib/auditRatings';
 
 type Category =
   | 'Memory & Retention'
@@ -603,12 +604,6 @@ export default function AuditTool({ principles }: AuditToolProps) {
     setTimeout(() => setCopied(false), 2000);
   };
 
-  const shareLegacyUrl = () => {
-    const scores = principles.map((p) => ratings[p.id] ?? 0).join(',');
-    const url = `${window.location.origin}/audit?r=${scores}`;
-    navigator.clipboard.writeText(url);
-  };
-
   const shareReport = async () => {
     if (!results) return;
 
@@ -649,14 +644,9 @@ export default function AuditTool({ principles }: AuditToolProps) {
     const params = new URLSearchParams(window.location.search);
     const encoded = params.get('r');
     if (encoded) {
-      const scores = encoded.split(',').map((s) => parseInt(s, 10));
-      const newRatings: Record<string, number | null> = {};
-      principles.forEach((p, i) => {
-        const score = scores[i];
-        newRatings[p.id] = score && score > 0 ? score : null;
-      });
+      const newRatings = parseLegacyRatings(encoded, principles.map((p) => p.id));
       setRatings(newRatings);
-      if (scores.some((s) => s > 0)) {
+      if (Object.values(newRatings).some((score) => score !== null)) {
         setShowResults(true);
       }
     }

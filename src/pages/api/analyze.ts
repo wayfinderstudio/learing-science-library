@@ -115,7 +115,7 @@ Note: Principles not applicable to this section type have already been filtered 
 
 `;
   } else {
-    prompt = `You are an expert in learning science and instructional design. Analyze the provided screenshots of a learning experience and evaluate it against each of the following 13 essential learning science principles.
+    prompt = `You are an expert in learning science and instructional design. Analyze the provided screenshots of a learning experience and evaluate it against each of the following ${applicablePrinciples.length} essential learning science principles.
 
 For each principle, provide:
 1. A score from 1-5 based on the rubric criteria below
