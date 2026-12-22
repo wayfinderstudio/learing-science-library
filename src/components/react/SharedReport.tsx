@@ -1,5 +1,6 @@
 import { useMemo } from 'react';
 import { auditData } from '../../data/auditPrompts';
+import { countAuditedPrinciples } from '../../lib/auditRatings';
 
 type Category =
   | 'Memory & Retention'
@@ -118,7 +119,7 @@ export default function SharedReport({ principles, report }: SharedReportProps) 
             {results.average.toFixed(1)} / 5.0
           </div>
           <div className="text-slate-500">
-            Overall Score ({results.totalRated}/{principles.length} principles rated)
+            Overall Score ({results.totalRated}/{countAuditedPrinciples(report.ratings)} principles rated)
           </div>
         </div>
       </div>

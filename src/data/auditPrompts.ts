@@ -170,4 +170,17 @@ export const auditData: Record<string, AuditPromptData> = {
     },
     appliesTo: ['lesson', 'practice', 'overall'],
   },
+  // The "Effective Feedback" principle, which kept its original ID and URL.
+  'feedback-timing': {
+    prompt: 'How well does your feedback help learners improve their work?',
+    recommendation: 'Point to the part of the work that needs to change and say what to do next, in words learners already know. Comment on the work, not the person. Give feedback while learners can still use it, then let them revise or try a similar problem.',
+    rubric: {
+      1: { label: 'Not implemented', description: 'Learners get no response to their work, or only a final score or grade.' },
+      2: { label: 'Minimal', description: 'Feedback marks work right or wrong without saying what to change, or it judges the learner instead of the work.' },
+      3: { label: 'Partial', description: 'Feedback explains some mistakes, but it is often generic, hard to understand, too late to use, or not followed by another try.' },
+      4: { label: 'Well implemented', description: 'Feedback names the part that needs work and a next step in plain words, stays about the work, arrives in time to use, and leaves room to try again.' },
+      5: { label: 'Fully integrated', description: 'All feedback meets these standards, its detail and timing suit the learner and the task, and learners use it to revise or solve a similar problem.' },
+    },
+    appliesTo: ['post-quiz', 'quiz', 'practice', 'review', 'overall'],
+  },
 };

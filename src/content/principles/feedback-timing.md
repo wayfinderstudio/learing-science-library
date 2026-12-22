@@ -5,6 +5,7 @@ tags: ["feedback", "learning", "timing", "correction", "revision"]
 relatedPrinciples: ["retrieval-practice", "deliberate-practice", "formative-assessment", "learning-from-errors", "correcting-misconceptions"]
 keyResearchers: ["John Hattie", "Ruth Butler", "Valerie Shute"]
 summary: "Good feedback is specific, understandable, nonthreatening, well timed, and followed by a chance to revise."
+essential: true
 audienceRelevance:
   learningDesigners: "critical"
   educators: "critical"
