@@ -3,7 +3,7 @@ title: "Hands-On Learning"
 category: "Practice & Skill Building"
 tags: ["embodied cognition", "active learning", "kinesthetic", "manipulation", "concrete experience"]
 summary: "Understanding abstract concepts through physical manipulation, bodily engagement, and concrete perceptual-motor activities that ground learning in tangible experience."
-relatedPrinciples: ["worked-examples", "scaffolding-and-fading", "dual-coding", "generation-effect"]
+relatedPrinciples: ["worked-examples", "scaffolding-and-fading", "dual-coding", "generation-effect", "learning-by-making"]
 keyResearchers: ["Jean Piaget", "John Dewey", "Arthur Glenberg", "Sian Beilock"]
 ---
 

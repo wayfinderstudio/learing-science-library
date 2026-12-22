@@ -1,8 +1,8 @@
 ---
 title: "Schema Theory"
 category: "Transfer & Application"
-tags: ["knowledge organization", "mental models", "understanding", "expertise"]
-relatedPrinciples: ["chunking", "transfer-of-learning", "cognitive-load-theory"]
+tags: ["prior knowledge", "knowledge organization", "mental models", "understanding", "expertise"]
+relatedPrinciples: ["chunking", "transfer-of-learning", "cognitive-load-theory", "correcting-misconceptions"]
 keyResearchers: ["Frederic Bartlett", "Richard Anderson", "David Rumelhart"]
 summary: "Learners organize knowledge into mental frameworks (schemas) that shape how new information is understood, remembered, and applied."
 audienceRelevance:
@@ -24,6 +24,16 @@ For example, your "restaurant schema" includes expectations about ordering food,
 
 Schemas are central to learning and expertise. Experts have well-developed, richly connected schemas in their domain that allow them to quickly categorize problems, retrieve relevant knowledge, and perceive meaningful patterns that novices miss. Instructional design can help learners build effective schemas by organizing information clearly, highlighting relationships, and providing varied examples.
 
+### Prior Knowledge
+
+Schemas are built from prior knowledge, so it is worth finding out what learners already know before teaching. New knowledge attaches to existing knowledge, and that knowledge is also what people think, imagine, and solve problems with.
+
+Prior knowledge can affect learning in three ways:
+
+- **It helps** when it is accurate and learners see how it connects to the new material.
+- **It is missing** when learners lack something the lesson assumes. They may follow the words without understanding them.
+- **It gets in the way** when it is wrong or applied in the wrong place. This calls for correcting the misconception, not just adding information.
+
 ## The Research
 
 - **Bartlett (1932)** introduced schema theory through memory studies, showing that people reconstruct memories to fit existing schemas rather than recording experiences exactly.
@@ -34,9 +44,17 @@ Schemas are central to learning and expertise. Experts have well-developed, rich
 
 - **Chase & Simon (1973)** showed that chess experts' superior memory for meaningful positions comes from pattern recognition enabled by schemas, not better general memory.
 
+- **Recht & Leslie (1988)** had 64 junior high students with high or low reading ability, and high or low knowledge of baseball, read an account of part of a game. Knowing more about baseball improved results on every measure of memory, and the benefit did not depend on reading ability.
+
+- **Simonsmeier et al. (2022)** meta-analyzed 8,776 effect sizes and found that prior knowledge was, on average, a weak predictor of how much people gained from instruction. Knowing more at the start does not guarantee learning more.
+
 ## How to Apply It
 
 ### For Learning Designers & App Developers
+
+- **Check before you teach**: Start with a few questions about the knowledge the lesson depends on, and use the answers to choose a starting point.
+
+- **Fill gaps first**: Offer a short lesson on missing basics before the main content, and let learners who know them skip it.
 
 - **Organize information clearly**: Present material in ways that help learners build organized mental structures—categories, hierarchies, relationships.
 
@@ -48,6 +66,10 @@ Schemas are central to learning and expertise. Experts have well-developed, rich
 
 ### For Educators
 
+- **List what the lesson assumes**: Write down the facts, terms, and skills learners need, then check for each one.
+
+- **Bring prior knowledge to mind**: Ask learners what they already know before introducing the new idea. Knowledge they don't think of can't help them.
+
 - **Preview organization**: Before teaching new material, show learners how it's organized and how it connects to previous learning.
 
 - **Compare and contrast**: Help learners see both similarities and differences across examples to build flexible schemas.
@@ -57,6 +79,8 @@ Schemas are central to learning and expertise. Experts have well-developed, rich
 - **Check for misconceptions**: Sometimes learners have schemas that are incorrect or incomplete. Surface these and address them directly.
 
 ### For Self-Learners
+
+- **Find the missing piece**: When something makes no sense, look for the first term or step you can't explain and learn that first.
 
 - **Organize your notes**: Create outlines, concept maps, or other visual organizers that show relationships between ideas.
 
@@ -89,6 +113,10 @@ Schemas can be incorrect or poorly organized. Quantity of knowledge doesn't guar
 - **Build toward expert schemas**: Consider what organizational structures experts use and help learners develop similar frameworks.
 
 ## Further Reading
+
+- Recht, D. R., & Leslie, L. (1988). "Effect of prior knowledge on good and poor readers' memory of text." *Journal of Educational Psychology*, 80(1), 16-20.
+
+- Simonsmeier, B. A., Flaig, M., Deiglmayr, A., Schalk, L., & Schneider, M. (2022). "Domain-specific prior knowledge and learning: A meta-analysis." *Educational Psychologist*, 57(1), 31-54.
 
 - Bartlett, F. C. (1932). *Remembering: A Study in Experimental and Social Psychology*. Cambridge University Press.
 - Anderson, R. C. (1977). "The notion of schemata and the educational enterprise." In R. C. Anderson et al. (Eds.), *Schooling and the Acquisition of Knowledge*. Lawrence Erlbaum.

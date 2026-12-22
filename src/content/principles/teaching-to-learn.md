@@ -4,7 +4,7 @@ category: "Transfer & Application"
 tags: ["explanation", "elaboration", "social learning", "peer instruction", "protégé effect"]
 summary: "Teaching others improves the teacher's own understanding—the act of explaining forces deeper processing, reveals gaps in knowledge, and strengthens memory for the material."
 relatedPrinciples: ["peer-instruction", "retrieval-practice", "elaboration", "self-explanation"]
-keyResearchers: ["John Bargh", "Chase Catherine", "Logan Fiorella", "Alison King"]
+keyResearchers: ["John Bargh", "Catherine Chase", "Logan Fiorella", "Alison King"]
 ---
 
 ## What It Is
@@ -27,9 +27,13 @@ Remarkably, even teaching to an imaginary student or inanimate object produces b
 
 - **Koh et al. (2018)** meta-analyzed learning-by-teaching studies and found moderate to large effect sizes on both near and far transfer, with effects strongest when teaching involved explanation and reflection.
 
+- **Okita & Schwartz (2013)** studied "recursive feedback," which tutors get by watching their pupils use what they were taught. Adults who watched their pupil answer an examiner learned more than several comparison groups that did not get this feedback. High school students who watched a computer agent they had taught also solved new logic problems better than students who practiced themselves.
+
 ## How to Apply It
 
 ### For Learning Designers & App Developers
+
+- **Show the teacher the result**: After learners teach a person or a virtual agent, let them watch that pupil answer questions, then revise their explanation.
 
 - **Include teaching activities**: Design activities where learners explain concepts to others—peer discussion, presentation creation, or explanation to the system itself.
 
@@ -54,6 +58,8 @@ Remarkably, even teaching to an imaginary student or inanimate object produces b
 - **Value explanation over recitation**: When students explain in their own words rather than reciting definitions, they're engaging in the active processing that produces learning.
 
 ### For Self-Learners
+
+- **Watch your student try it**: After explaining something, ask the other person to use it without your help. Where they struggle shows what to study or explain better.
 
 - **Explain to learn**: When you study something, explain it out loud as if teaching someone else. The rubber duck debugging technique works for learning too.
 
@@ -92,6 +98,8 @@ This usually means you don't understand it as well as you think. Inability to ex
 - **Emotional considerations**: Some people feel anxious about teaching, especially teaching peers. Create psychologically safe conditions for peer instruction.
 
 ## Further Reading
+
+- Okita, S. Y., & Schwartz, D. L. (2013). "Learning by teaching human pupils and teachable agents: The importance of recursive feedback." *Journal of the Learning Sciences*, 22(3), 375-412.
 
 - Fiorella, L., & Mayer, R. E. (2016). "Eight ways to promote generative learning." *Educational Psychology Review*, 28(4), 717-741.
 - Roscoe, R. D., & Chi, M. T. H. (2008). "Tutor learning: The role of explaining and responding to questions." *Instructional Science*, 36(4), 321-350.
