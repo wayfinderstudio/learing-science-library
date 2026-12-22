@@ -1,7 +1,7 @@
 ---
 title: "Dual Coding"
 category: "Memory & Retention"
-tags: ["visual learning", "memory", "encoding", "multimedia"]
+tags: ["visual learning", "visualization", "diagrams", "memory", "encoding", "multimedia"]
 relatedPrinciples: ["cognitive-load-theory", "elaboration", "concrete-examples"]
 keyResearchers: ["Allan Paivio", "Richard Mayer", "Mark Sadoski"]
 summary: "Combining verbal and visual representations of information enhances learning and memory by creating multiple retrieval pathways."
@@ -24,6 +24,20 @@ Imagine you're learning about the water cycle. Reading a text description create
 
 This doesn't mean that simply adding pictures to text always helps. The visual and verbal information need to be meaningfully integrated—the picture should illustrate and reinforce the text, not just decorate it. When done well, dual coding leverages the full capacity of working memory by distributing processing across both channels.
 
+### Visualizing to Think
+
+Visuals do more than strengthen memory. A good chart, map, or diagram also organizes information so that people can see relationships and reason about them. Placing related items near each other makes patterns easy to find that would be buried in a paragraph.
+
+This works for information that isn't spatial, too. The form should match the relationship you want to show:
+
+- **Overlap and difference**: Venn diagram
+- **Comparison across several features**: table
+- **Change over time**: line graph or timeline
+- **Steps and decisions**: flowchart
+- **Parts and levels**: tree diagram
+- **Connections among ideas**: concept map
+- **Location and distance**: map
+
 ## The Research
 
 - **Paivio (1971, 1986)** established the foundational dual coding theory through experiments showing that concrete words (which easily evoke mental images, like "elephant") are remembered better than abstract words (like "justice"). This concreteness effect suggests that words that activate both verbal and visual systems are more memorable.
@@ -36,11 +50,17 @@ This doesn't mean that simply adding pictures to text always helps. The visual a
 
 - **Sadoski & Paivio (2001)** reviewed evidence that dual coding effects appear across learning tasks: vocabulary learning, reading comprehension, problem-solving, and long-term knowledge retention.
 
+- **Larkin & Simon (1987)** showed that a diagram and a text can contain the same information, yet the diagram can be easier to reason with. It groups information by location and makes visible what a reader of the text would have to work out.
+
+- **Ainsworth, Prain, & Tytler (2011)** argued that drawing should be explicitly recognized as a key element of science education.
+
 However, multimedia research also shows important boundary conditions: poorly designed multimedia (redundant, overwhelming, or distracting visuals) can hurt learning rather than help it.
 
 ## How to Apply It
 
 ### For Learning Designers & App Developers
+
+- **Choose the visual by the question**: Decide what learners should compare, trace, or find, then pick the form that makes that easiest.
 
 - **Pair text with meaningful visuals**: Every concept that can be visualized should be. But the visual should add information or clarify the text, not just repeat it decoratively.
 
@@ -54,6 +74,8 @@ However, multimedia research also shows important boundary conditions: poorly de
 
 ### For Educators
 
+- **Let learners choose and defend a visual**: Ask which chart or diagram fits the information and why.
+
 - **Draw while explaining**: When presenting concepts, sketch diagrams, timelines, or visual organizers alongside your verbal explanation. Let students see the visual being built.
 
 - **Have students create visuals**: Ask students to draw diagrams, concept maps, or sketches representing what they've learned. This forces them to process information visually.
@@ -63,6 +85,8 @@ However, multimedia research also shows important boundary conditions: poorly de
 - **Teach visual literacy**: Help students learn to "read" diagrams, graphs, and visual representations. Not all students automatically know how to extract meaning from visuals.
 
 ### For Self-Learners
+
+- **Draw to solve, not just to remember**: When a problem feels tangled, sketch the parts and how they connect before trying to answer it.
 
 - **Sketch while reading**: When you encounter a complex concept, try drawing it. Even a rough sketch forces you to process the information visually.
 
@@ -99,6 +123,10 @@ While multimedia learning applies dual coding principles, you can benefit from d
 - **Support different learning paths**: Some learners may prefer to start with the diagram and then read explanatory text; others may prefer the reverse. When possible, allow flexible navigation that supports different approaches.
 
 ## Further Reading
+
+- Larkin, J. H., & Simon, H. A. (1987). "Why a diagram is (sometimes) worth ten thousand words." *Cognitive Science*, 11(1), 65-100.
+
+- Ainsworth, S., Prain, V., & Tytler, R. (2011). "Drawing to learn in science." *Science*, 333(6046), 1096-1097.
 
 - Paivio, A. (1986). *Mental Representations: A Dual Coding Approach*. Oxford University Press. (The definitive theoretical work)
 - Mayer, R. E. (2009). *Multimedia Learning* (2nd ed.). Cambridge University Press. (Research-based principles for multimedia design)

@@ -2,7 +2,7 @@
 title: "Learning from Errors"
 category: "Feedback & Assessment"
 tags: ["errors", "mistakes", "feedback", "correction"]
-relatedPrinciples: ["growth-mindset", "desirable-difficulties", "formative-assessment"]
+relatedPrinciples: ["growth-mindset", "desirable-difficulties", "formative-assessment", "correcting-misconceptions"]
 keyResearchers: ["Janet Metcalfe", "Nate Kornell", "Robert Bjork"]
 summary: "Errors, when followed by corrective feedback, can be powerful learning opportunities that produce better memory than errorless learning."
 audienceRelevance:
@@ -23,6 +23,8 @@ Traditional views held that errors should be avoided in learning because they mi
 This counterintuitive finding occurs because errors create "prediction error"—a mismatch between what we expected and what happened. This mismatch signals the brain to update its understanding, leading to stronger encoding of the correct information. Additionally, attempting to retrieve an answer (even unsuccessfully) activates related knowledge structures that can support subsequent learning.
 
 The key condition is that errors must be followed by corrective feedback. Errors left uncorrected can indeed entrench misconceptions. But errors followed by clear feedback create powerful learning moments.
+
+Some wrong answers come from a deeper false belief that keeps producing the same mistake. Correcting one answer at a time rarely fixes these. See Correcting Misconceptions for how to find and work through the belief behind them.
 
 ## The Research
 

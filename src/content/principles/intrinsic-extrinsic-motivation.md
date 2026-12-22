@@ -1,7 +1,7 @@
 ---
 title: "Intrinsic vs Extrinsic Motivation"
 category: "Motivation & Engagement"
-tags: ["motivation", "rewards", "engagement", "autonomy"]
+tags: ["motivation", "rewards", "habits", "engagement", "autonomy"]
 relatedPrinciples: ["self-determination-theory", "interest-and-curiosity", "self-efficacy"]
 keyResearchers: ["Edward Deci", "Richard Ryan", "Mark Lepper"]
 summary: "Intrinsic motivation (doing something for its own sake) typically produces deeper engagement and better outcomes than extrinsic motivation (doing it for external rewards)."
@@ -24,6 +24,19 @@ Both types of motivation can produce behavior, but they have different effects o
 
 The relationship between intrinsic and extrinsic motivation is more complex than "intrinsic good, extrinsic bad." Extrinsic motivators can be useful, particularly for tasks that aren't inherently interesting or when building initial engagement. But poorly designed external rewards can "crowd out" intrinsic motivation—a phenomenon called the overjustification effect—making people less likely to engage in the activity without rewards.
 
+### How Rewards Build Behavior
+
+People tend to repeat behavior that is followed by something they value. This is called reinforcement, and it explains why rewards can get a reluctant learner started. The reward can be external, like a prize, or internal, like the satisfaction of solving a hard problem.
+
+To use rewards to start a behavior:
+
+1. **Choose one clear behavior**: "Practice for ten minutes" works better than "Try harder."
+2. **Reward it soon afterward**: The connection should be obvious.
+3. **Reward steps toward the goal**: Early on, recognize small improvements. Raise the bar as the learner improves.
+4. **Fade the reward**: Once the behavior is regular, give the reward less often and point to the benefits the learner now feels.
+
+Rewards increase whatever they are attached to. Rewarding time spent can produce slow work, and rewarding speed can produce careless work.
+
 ## The Research
 
 - **Deci (1971)** demonstrated the overjustification effect: college students who were paid to solve puzzles subsequently spent less free time on puzzles than students who were never paid. The external reward undermined intrinsic interest.
@@ -36,9 +49,15 @@ The relationship between intrinsic and extrinsic motivation is more complex than
 
 - **Cerasoli, Nicklin, & Ford (2014)** meta-analyzed the relationship between intrinsic motivation and performance, finding a strong positive relationship (ρ = .26), with intrinsic motivation predicting quality of performance even more than quantity.
 
+- **Skinner (1953)** set out the principles of operant behavior, including how consequences can be used to shape a behavior and maintain it.
+
+- **Lally et al. (2010)** tracked people repeating a daily behavior in the same context. The estimated time for it to become automatic ranged from 18 to 254 days, and missing one day did not materially affect the process. A reward may need to support a new routine for longer than expected.
+
 ## How to Apply It
 
 ### For Learning Designers & App Developers
+
+- **Reward learning behavior, not just activity**: Attach rewards to reviewing mistakes or finishing practice, not to opening the app.
 
 - **Find the fun**: Design activities that are inherently interesting, challenging, or meaningful. Gamification that relies on points and badges without intrinsic interest is fragile.
 
@@ -49,6 +68,8 @@ The relationship between intrinsic and extrinsic motivation is more complex than
 - **Avoid undermining interest**: Be cautious about adding extrinsic rewards to activities learners already find interesting—you may reduce intrinsic motivation.
 
 ### For Educators
+
+- **Use rewards to start, not to sustain**: Save them for work learners avoid, and reduce them as confidence and interest grow.
 
 - **Emphasize meaning over points**: Help students see why material matters, not just what grade they'll get.
 
@@ -91,6 +112,10 @@ Intrinsic motivation arises from genuine interest, competence, and autonomy—no
 - **Plan for reward removal**: If you use extrinsic motivators, have a plan for how engagement will continue when rewards are removed.
 
 ## Further Reading
+
+- Skinner, B. F. (1953). *Science and Human Behavior*. Macmillan.
+
+- Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). "How are habits formed: Modelling habit formation in the real world." *European Journal of Social Psychology*, 40(6), 998-1009.
 
 - Deci, E. L., & Ryan, R. M. (1985). *Intrinsic Motivation and Self-Determination in Human Behavior*. Plenum.
 - Deci, E. L., Koestner, R., & Ryan, R. M. (1999). "A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation." *Psychological Bulletin*, 125(6), 627-668.

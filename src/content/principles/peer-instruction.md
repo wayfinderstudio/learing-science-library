@@ -1,7 +1,7 @@
 ---
 title: "Peer Instruction"
 category: "Motivation & Engagement"
-tags: ["collaborative learning", "discussion", "active learning", "social learning", "classroom techniques"]
+tags: ["collaborative learning", "cooperative learning", "discussion", "active learning", "social learning", "classroom techniques"]
 summary: "A structured approach where learners teach and explain concepts to each other, improving understanding through discussion and requiring learners to articulate their reasoning."
 relatedPrinciples: ["teaching-to-learn", "retrieval-practice", "elaboration", "belonging"]
 keyResearchers: ["Eric Mazur", "Catherine Crouch", "Derek Bruff", "Michelene Chi"]
@@ -24,6 +24,17 @@ The power of peer instruction comes from multiple mechanisms: students must arti
 
 Peer instruction transforms learners from passive recipients into active participants who construct understanding through dialogue. It leverages the social nature of learning and creates communities where helping others is valued.
 
+### Cooperative Learning
+
+Peer instruction is one form of a broader idea: people can learn more by working together than alone. In cooperative learning, a group shares a goal and builds something or solves a problem together. Listening and sharing are what make it work, because they expose each learner to other ways of thinking.
+
+Putting people in a group is not enough. Good cooperation needs:
+
+- **A shared goal**: The group succeeds or fails together.
+- **Individual responsibility**: Each person has to learn the material and contribute.
+- **A task that needs everyone**: If one person can do it alone, one person usually will.
+- **Real listening**: Members respond to and build on each other's ideas.
+
 ## The Research
 
 - **Mazur (1997)** transformed introductory physics instruction using peer instruction, achieving dramatic gains on the Force Concept Inventory (a measure of conceptual understanding) compared to traditional lecture—gains that have been replicated across thousands of instructors.
@@ -36,9 +47,17 @@ Peer instruction transforms learners from passive recipients into active partici
 
 - **Chi et al. (2018)** compared different interactive learning modes and found that constructive activities (generating) and interactive activities (discussing) produced better learning than active but individual activities.
 
+- **Johnson & Johnson (2009)** described how more than 1,200 studies of cooperative, competitive, and individual effort have tested and refined social interdependence theory, the foundation of cooperative learning.
+
+- **Slavin (1988)** compared types of cooperative learning in studies lasting at least four weeks. Methods with both group goals and individual accountability had a median effect of +0.30 on achievement (32 studies). Group goals alone had almost none (+0.04, 8 studies).
+
+- **Barron (2003)** studied twelve groups of three 6th graders. Prior achievement and the number of correct ideas did not explain which groups did well. Successful groups engaged with correct proposals, while less successful groups tended to ignore or reject them.
+
 ## How to Apply It
 
 ### For Learning Designers & App Developers
+
+- **Design tasks that need more than one person**: Give each member different information or a different role, then require a shared result.
 
 - **Build discussion prompts into content**: After key concept presentations, include challenging questions that set up peer discussion. These "concept tests" should target common misconceptions.
 
@@ -52,6 +71,10 @@ Peer instruction transforms learners from passive recipients into active partici
 
 ### For Educators
 
+- **Teach listening directly**: Have learners restate a partner's idea before adding their own.
+
+- **Check each person's learning**: Pair the group product with an individual question or explanation.
+
 - **Use concept tests strategically**: Develop or find questions that probe common misconceptions. The best questions have distractors that many students find appealing—setting up productive disagreement.
 
 - **Allow enough discussion time**: Genuine peer instruction requires time for real discussion, not just quick consultation. 2-5 minutes of discussion is typical, depending on complexity.
@@ -63,6 +86,8 @@ Peer instruction transforms learners from passive recipients into active partici
 - **Create a culture of talk**: Peer instruction works best when explaining to peers is normalized and valued. Establish this culture early and reinforce it consistently.
 
 ### For Self-Learners
+
+- **Give a study group a shared goal**: Agree on something to produce together, such as a practice test or a summary, and divide the parts.
 
 - **Form study groups**: Even informal discussion with peers learning the same material can provide peer instruction benefits. Explain concepts to each other and debate disagreements.
 
@@ -101,6 +126,12 @@ The "coverage" model of teaching assumes more content presented equals more lear
 - **Scaling challenges**: While technology can enable peer matching at scale, asynchronous peer instruction loses some benefits of real-time discussion. Consider synchronous options when possible.
 
 ## Further Reading
+
+- Johnson, D. W., & Johnson, R. T. (2009). "An educational psychology success story: Social interdependence theory and cooperative learning." *Educational Researcher*, 38(5), 365-379.
+
+- Slavin, R. E. (1988). "Cooperative learning and student achievement." *Educational Leadership*, 46(2), 31-33.
+
+- Barron, B. (2003). "When smart groups fail." *Journal of the Learning Sciences*, 12(3), 307-359.
 
 - Mazur, E. (1997). *Peer Instruction: A User's Manual*. Pearson. (The foundational text)
 - Crouch, C. H., & Mazur, E. (2001). "Peer instruction: Ten years of experience and results." *American Journal of Physics*, 69(9), 970-977.
