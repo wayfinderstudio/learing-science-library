@@ -4,6 +4,7 @@ import ImageUpload from './ImageUpload';
 import FollowUpQuestions, { type FollowUpAnswer } from './FollowUpQuestions';
 import UpfrontContextModal from './UpfrontContextModal';
 import NavigationMode from './NavigationMode';
+import { postJson } from '../../lib/postJson';
 import { auditData } from '../../data/auditPrompts';
 import {
   type UpfrontContextAnswers,
@@ -417,31 +418,21 @@ export default function AuditTool({ principles }: AuditToolProps) {
           })
         );
 
-        const response = await fetch('/api/analyze', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            images: imageData,
-            sectionName: section.name,
-            sectionType: section.typeOverride,
-            sectionNotes: section.notes || undefined,
-            upfrontContext: Object.keys(context).length > 0 ? context : undefined,
-          }),
+        const data = await postJson('/api/analyze', {
+          images: imageData,
+          sectionName: section.name,
+          sectionType: section.typeOverride,
+          sectionNotes: section.notes || undefined,
+          upfrontContext: Object.keys(context).length > 0 ? context : undefined,
         });
-
-        if (!response.ok) {
-          const errorData = await response.json();
-          throw new Error(errorData.error || `Analysis failed for ${section.name}`);
-        }
-
-        const data = await response.json();
         results.push({
           sectionId: section.id,
           sectionName: section.name,
           scores: data.scores,
         });
       } catch (err) {
-        setError(err instanceof Error ? err.message : 'Analysis failed');
+        const reason = err instanceof Error ? err.message : 'The AI audit could not be completed.';
+        setError(`${section.name}: ${reason} You can also use Manual Audit, which does not need AI.`);
         setIsAnalyzing(false);
         setAnalyzingSection(null);
         return;
@@ -520,18 +511,7 @@ export default function AuditTool({ principles }: AuditToolProps) {
     }));
 
     try {
-      const response = await fetch('/api/refine-analysis', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ originalScores, answers }),
-      });
-
-      if (!response.ok) {
-        const errorData = await response.json();
-        throw new Error(errorData.error || 'Failed to refine analysis');
-      }
-
-      const data = await response.json();
+      const data = await postJson('/api/refine-analysis', { originalScores, answers });
       setRefinedScores(data.refinedScores || []);
 
       // Update ratings with refined scores
@@ -540,15 +520,17 @@ export default function AuditTool({ principles }: AuditToolProps) {
         newRatings[refined.principleId] = refined.refinedScore;
       }
       setRatings(newRatings);
+      setShowFollowUp(false);
     } catch (err) {
-      setError(err instanceof Error ? err.message : 'Failed to refine analysis');
+      const reason = err instanceof Error ? err.message : 'The AI audit could not be completed.';
+      setError(`${reason} Your answers are still here. You can also skip to your original results.`);
     } finally {
       setIsRefining(false);
-      setShowFollowUp(false);
     }
   }, [combinedAiScores, lowScoringPrinciples, ratings]);
 
   const handleFollowUpSkip = useCallback(() => {
+    setError(null);
     setShowFollowUp(false);
   }, []);
 
@@ -945,7 +927,7 @@ export default function AuditTool({ principles }: AuditToolProps) {
       {/* Follow-up Questions Phase */}
       {mode === 'ai' && showFollowUp && lowScoringPrinciples.length > 0 && (
         <div className="space-y-6">
-          {isRefining ? (
+          {isRefining && (
             <div className="bg-white rounded-lg border border-slate-200 p-8 text-center">
               <svg className="animate-spin h-8 w-8 mx-auto mb-4 text-slate-600" viewBox="0 0 24 24">
                 <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" fill="none" />
@@ -953,14 +935,16 @@ export default function AuditTool({ principles }: AuditToolProps) {
               </svg>
               <p className="text-slate-600">Refining your results based on your answers...</p>
             </div>
-          ) : (
+          )}
+          {/* Hidden rather than removed while refining, so a failed call keeps the answers */}
+          <div hidden={isRefining}>
             <FollowUpQuestions
               key={lowScoringPrinciples.map((p) => p.id).join(',')}
               lowScoringPrinciples={lowScoringPrinciples}
               onComplete={handleFollowUpComplete}
               onSkip={handleFollowUpSkip}
             />
-          )}
+          </div>
           {error && (
             <div className="p-3 bg-red-50 border border-red-200 rounded-lg text-sm text-red-700">
               {error}

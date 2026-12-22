@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
-import Anthropic from '@anthropic-ai/sdk';
 import { auditData } from '../../data/auditPrompts';
+import { aiErrorResponse, askForJson, requireReply } from '../../lib/claude';
 
 export const prerender = false;
 
@@ -108,15 +108,6 @@ Be specific in your recommendations. Reference the user's context when adjusting
 
 export const POST: APIRoute = async ({ request }) => {
   try {
-    const apiKey = import.meta.env.ANTHROPIC_API_KEY;
-
-    if (!apiKey) {
-      return new Response(
-        JSON.stringify({ error: 'API key not configured' }),
-        { status: 500, headers: { 'Content-Type': 'application/json' } }
-      );
-    }
-
     const { originalScores, answers } = await request.json();
 
     if (!originalScores || !Array.isArray(originalScores) || originalScores.length === 0) {
@@ -126,41 +117,17 @@ export const POST: APIRoute = async ({ request }) => {
       );
     }
 
-    const client = new Anthropic({ apiKey });
-
-    const response = await client.messages.create({
-      model: 'claude-sonnet-4-20250514',
-      max_tokens: 4096,
-      messages: [
-        {
-          role: 'user',
-          content: buildRefinePrompt(originalScores, answers || []),
-        },
-      ],
-    });
-
-    const textContent = response.content.find((block) => block.type === 'text');
-    if (!textContent || textContent.type !== 'text') {
-      throw new Error('No text response from API');
-    }
-
-    // Parse the JSON response
-    const jsonMatch = textContent.text.match(/\{[\s\S]*\}/);
-    if (!jsonMatch) {
-      throw new Error('Could not parse JSON from response');
-    }
-
-    const result = JSON.parse(jsonMatch[0]);
+    const result = await askForJson(
+      import.meta.env.ANTHROPIC_API_KEY,
+      buildRefinePrompt(originalScores, answers || [])
+    );
+    requireReply(Array.isArray(result.refinedScores));
 
     return new Response(JSON.stringify(result), {
       status: 200,
       headers: { 'Content-Type': 'application/json' },
     });
   } catch (error) {
-    console.error('Refine analysis error:', error);
-    return new Response(
-      JSON.stringify({ error: error instanceof Error ? error.message : 'Analysis failed' }),
-      { status: 500, headers: { 'Content-Type': 'application/json' } }
-    );
+    return aiErrorResponse('Refine analysis error:', error);
   }
 };
